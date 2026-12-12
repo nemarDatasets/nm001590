@@ -1,0 +1,61 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "[Unspecified1]": {},
+    "[Unspecified2]": {}
+  },
+  "title": "10.5281/zenodo.21982977",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001590",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001590",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0104-8",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "sizes": [
+    "3.95 GB (1339 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "EEG dataset organized in BIDS format (BrainVision files: .eeg, .vhdr, .vmrk, with .json and .tsv sidecars), comprising 1339 files (about 3.95 GB). The data were converted to BIDS using MNE-BIDS. The source record is Zenodo DOI 10.5281/zenodo.21982977. The experimental task, participant population, and acquisition details are not documented in the available metadata; the original authors must supply a proper title, author list, and description before DOI minting.",
+  "keywords": [
+    {
+      "term": "electroencephalography"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "BIDS"
+    }
+  ],
+  "source_hash": "746d3abefa30e2c4c9ad508be143d6e3df1c8f3ca0e7aaf4bb3bf760cb7485fd"
+}
