@@ -1,0 +1,5 @@
+onset	duration	trial_type	value	sample
+15.25	0.0	BAD boundary	1	1952
+15.25	0.0	EDGE boundary	2	1952
+1964.59375	0.0	BAD boundary	1	251468
+1964.59375	0.0	EDGE boundary	2	251468

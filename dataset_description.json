@@ -1,0 +1,22 @@
+{
+  "Name": "10.5281/zenodo.21982977",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "[Unspecified1]",
+    "[Unspecified2]"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.21.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "SourceDatasets": [
+    {
+      "URL": "10.5281/zenodo.21982977"
+    }
+  ]
+}
