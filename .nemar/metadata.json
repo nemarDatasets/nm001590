@@ -1,18 +1,31 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
+  "title": "10.5281/zenodo.21982977",
+  "description": "EEG dataset in BIDS format containing BrainVision recordings (.eeg, .vhdr, .vmrk) with JSON and TSV sidecar files, totalling 1339 files (about 3.95 GB). The data were converted to BIDS with MNE-BIDS (version 0.21.0) from the Zenodo record 10.5281/zenodo.21982977 and are released under a CC-BY-4.0 license. Details of the experimental task, participant population, and acquisition protocol are not documented in the available metadata; refer to the original Zenodo record for these.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "[Unspecified1]": {},
     "[Unspecified2]": {}
   },
-  "title": "10.5281/zenodo.21982977",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "electroencephalography"
+    },
+    {
+      "term": "BIDS"
+    },
+    {
+      "term": "BrainVision"
+    },
+    {
+      "term": "electrophysiology"
+    }
   ],
-  "resource_type_specific": "EEG Dataset",
   "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/nm001590",
@@ -35,6 +48,11 @@
       "relation_type": "References"
     }
   ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
   "sizes": [
     "3.95 GB (1339 files)"
   ],
@@ -45,17 +63,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "EEG dataset organized in BIDS format (BrainVision files: .eeg, .vhdr, .vmrk, with .json and .tsv sidecars), comprising 1339 files (about 3.95 GB). The data were converted to BIDS using MNE-BIDS. The source record is Zenodo DOI 10.5281/zenodo.21982977. The experimental task, participant population, and acquisition details are not documented in the available metadata; the original authors must supply a proper title, author list, and description before DOI minting.",
-  "keywords": [
-    {
-      "term": "electroencephalography"
-    },
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "BIDS"
-    }
-  ],
-  "source_hash": "746d3abefa30e2c4c9ad508be143d6e3df1c8f3ca0e7aaf4bb3bf760cb7485fd"
+  "source_hash": "b9a562d6bac0493214e8a0d3f2c19fec8470eec5a29dd01450311673f11d6fc8"
 }
