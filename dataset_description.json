@@ -1,10 +1,16 @@
 {
-  "Name": "10.5281/zenodo.21982977",
+  "Name": "EEG Dataset for ADHD Research in Children and Adolescents: Preprocessed Task Recordings and Seven Families of Aligned Features",
   "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "Authors": [
-    "[Unspecified1]",
-    "[Unspecified2]"
+    "Javier Sanchis",
+    "Álvaro Navarro",
+    "Jorge García-Carrasco",
+    "Nicolás Ruiz-Robledillo",
+    "Natalia Albaladejo-Blázquez",
+    "Mohand Tahar Kechadi",
+    "R. Ferrer-Cascales",
+    "Juan Trujillo"
   ],
   "GeneratedBy": [
     {
@@ -16,8 +22,22 @@
   "License": "CC-BY-4.0",
   "SourceDatasets": [
     {
-      "URL": "10.5281/zenodo.21982977"
+      "DOI": "10.5281/zenodo.21982977",
+      "Version": "1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.28676042.v2",
+      "Version": "v2"
     }
   ],
-  "Version": "1.0.0"
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.21982977",
+    "https://doi.org/10.1038/s41597-026-06758-7"
+  ],
+  "EthicsApprovals": [
+    "University of Alicante Ethical Committee approval UA-2023-05-17_1.",
+    "Alicante Institute for Health and Biomedical Research (ISABIAL) Ethical Committee approval PI2022-139.",
+    "Parents and legal guardians provided written informed consent for participation, data collection, and public sharing of their children's data in anonymized form."
+  ],
+  "Version": "1.0.1"
 }

@@ -1,6 +1,55 @@
-References
-----------
-Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896).https://doi.org/10.21105/joss.01896
+# EEG Dataset for ADHD Research in Children and Adolescents: Preprocessed Task Recordings and Seven Families of Aligned Features
 
-Pernet, C. R., Appelhoff, S., Gorgolewski, K. J., Flandin, G., Phillips, C., Delorme, A., Oostenveld, R. (2019). EEG-BIDS, an extension to the brain imaging data structure for electroencephalography. Scientific Data, 6, 103.https://doi.org/10.1038/s41597-019-0104-8
+## Overview
 
+This NEMAR BIDS derivative contains 669 pseudonymous subjects (`sub-001` through `sub-669`) and 669 continuous EEG recordings. There are no session directories. The recordings are labeled `task-rest` in this checkout, although the upstream BALLADEER-derived task inventory is organized as five task conditions: BAL01 (CogniFit cognitive assessment), BAL02 (Attention Robots), BAL03 (Slackline level 1), BAL04 (Slackline level 6), and BAL05 (Slackline level 11).
+
+The checkout contains no dedicated resting-state acquisition despite the BIDS `task-rest` label; recordings are task-derived source recordings represented in this derivative deposit. All recordings use a 128 Hz sampling rate. Per-recording channel counts are:
+
+| Recording channel count | Number of recordings | Evidence |
+| ---: | ---: | --- |
+| 14 EEG channels | 252 | `*_channels.tsv` and EEG sidecars |
+| 29 EEG channels | 417 | `*_channels.tsv` and EEG sidecars |
+
+Every channel row reports a 128.0 Hz sampling frequency. Each subject has one `sub-*_task-rest_eeg` BrainVision recording with `.eeg`, `.vhdr`, and `.vmrk` files, one EEG JSON sidecar, one `*_channels.tsv`, CapTrak coordinate/electrode files, and one subject-level `*_scans.tsv`.
+
+## Provenance and ethics
+
+This derivative is linked to Zenodo DOI `10.5281/zenodo.21982977` and BALLADEER v2, Figshare DOI `10.6084/m9.figshare.28676042.v2`. The associated publication is Sanchis et al., *Scientific Data* (2026), DOI `10.1038/s41597-026-06758-7`, PMCID `PMC13009486`.
+
+Ethical approvals were obtained from the University of Alicante (UA-2023-05-17_1) and the Alicante Institute for Health and Biomedical Research (ISABIAL; PI2022-139). Parents or legal guardians provided written consent for participation, data collection, and public sharing of anonymized data.
+
+## Directory layout
+
+```text
+.
+├── CHANGES
+├── LICENSE
+├── README
+├── dataset_description.json
+├── participants.json
+├── participants.tsv
+├── sub-*/
+│   ├── sub-*_scans.tsv
+│   └── eeg/
+│       ├── sub-*_space-CapTrak_coordsystem.json
+│       ├── sub-*_space-CapTrak_electrodes.json
+│       ├── sub-*_space-CapTrak_electrodes.tsv
+│       ├── sub-*_task-rest_channels.tsv
+│       ├── sub-*_task-rest_eeg.eeg
+│       ├── sub-*_task-rest_eeg.json
+│       ├── sub-*_task-rest_eeg.vhdr
+│       ├── sub-*_task-rest_eeg.vmrk
+│       └── sub-*_task-rest_events.tsv/json (where present)
+├── .bidsignore
+└── .gitignore
+```
+
+The `sub-*_task-rest_events.tsv/json` entries are present only for subjects that have event files; the remainder of the listed files are present for each subject.
+
+## References
+
+- Zenodo: https://doi.org/10.5281/zenodo.21982977
+- Sanchis et al., *A Multimodal Dataset for Neurophysiological and AI Applications*: https://doi.org/10.1038/s41597-026-06758-7
+- MNE-BIDS: Appelhoff et al. (2019), https://doi.org/10.21105/joss.01896
+- EEG-BIDS: Pernet et al. (2019), https://doi.org/10.1038/s41597-019-0104-8
