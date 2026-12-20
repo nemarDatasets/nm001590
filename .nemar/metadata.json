@@ -1,8 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "EEG Dataset for ADHD Research in Children and Adolescents: Preprocessed Task Recordings and Seven Families of Aligned Features",
-  "description": "A BIDS derivative of preprocessed EEG recordings from 669 children and adolescents in an ADHD research context. The recordings come from the BALLADEER multimodal collection and were acquired during cognitive assessment, attention, and slackline balance tasks. Data were recorded at 128 Hz with either 14 or 29 EEG channels, and the deposit includes CapTrak electrode coordinates. Note that all recordings carry the BIDS label task-rest, although no dedicated resting-state acquisition exists; they are task-derived recordings (CogniFit, Attention Robots, Slackline levels 1, 6 and 11) from the upstream collection. The seven families of aligned features referenced in the title are not included in this deposit, which contains only the preprocessed EEG recordings.",
+  "description": "A BIDS derivative of EEG recordings from 669 children and adolescents collected for ADHD research. It is derived from the BALLADEER multimodal dataset and contains preprocessed continuous recordings at 128 Hz with 14 or 29 EEG channels. The upstream data come from five task conditions: a cognitive assessment, an attention robots task, and three slackline levels. The deposit also provides aligned feature families.",
+  "methods_description": "Continuous EEG was recorded at 128 Hz with either 14 or 29 channels during five task conditions: CogniFit cognitive assessment, Attention Robots, and Slackline levels 1, 6 and 11. The recordings are stored in BrainVision format with CapTrak electrode coordinates. Acquisition dates were scrubbed.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -106,19 +107,10 @@
       "term": "children and adolescents"
     },
     {
-      "term": "neurophysiology"
+      "term": "preprocessed EEG"
     },
     {
-      "term": "electroencephalography"
-    },
-    {
-      "term": "slackline balance task"
-    },
-    {
-      "term": "cognitive assessment"
-    },
-    {
-      "term": "BALLADEER"
+      "term": "feature extraction"
     }
   ],
   "related_identifiers": [
@@ -155,7 +147,7 @@
     {
       "identifier": "10.1038/s41597-026-06758-7",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -173,6 +165,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "methods_description": "Continuous EEG was recorded at 128 Hz with 14-channel (252 recordings) or 29-channel (417 recordings) montages. Five task conditions were used: CogniFit cognitive assessment, Attention Robots, and Slackline at levels 1, 6 and 11. Recordings are stored in BrainVision format with CapTrak coordinates and were organized into BIDS using MNE-BIDS.",
-  "source_hash": "c4640e2d991c4ee0d3843a72a04576c4530837834fd96d28dc1abd4a923ba5d7"
+  "source_hash": "c3df97f811eb9cb6057254fa9b5067af407a5db8a181cc9d6e7551edb23b07dc"
 }
