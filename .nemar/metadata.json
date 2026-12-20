@@ -1,29 +1,126 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
-  "title": "10.5281/zenodo.21982977",
-  "description": "EEG dataset in BIDS format containing BrainVision recordings (.eeg, .vhdr, .vmrk) with JSON and TSV sidecar files, totalling 1339 files (about 3.95 GB). The data were converted to BIDS with MNE-BIDS (version 0.21.0) from the Zenodo record 10.5281/zenodo.21982977 and are released under a CC-BY-4.0 license. Details of the experimental task, participant population, and acquisition protocol are not documented in the available metadata; refer to the original Zenodo record for these.",
+  "title": "EEG Dataset for ADHD Research in Children and Adolescents: Preprocessed Task Recordings and Seven Families of Aligned Features",
+  "description": "A BIDS derivative of preprocessed EEG recordings from 669 children and adolescents in an ADHD research context. The recordings come from the BALLADEER multimodal collection and were acquired during cognitive assessment, attention, and slackline balance tasks. Data were recorded at 128 Hz with either 14 or 29 EEG channels, and the deposit includes CapTrak electrode coordinates. Note that all recordings carry the BIDS label task-rest, although no dedicated resting-state acquisition exists; they are task-derived recordings (CogniFit, Attention Robots, Slackline levels 1, 6 and 11) from the upstream collection. The seven families of aligned features referenced in the title are not included in this deposit, which contains only the preprocessed EEG recordings.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "[Unspecified1]": {},
-    "[Unspecified2]": {}
+    "[Unspecified2]": {},
+    "Javier Sanchis": {
+      "orcid": "0000-0002-0118-8127",
+      "affiliations": [
+        {
+          "name": "University of Alicante",
+          "identifier": "https://ror.org/05t8bcz72",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Álvaro Navarro": {
+      "orcid": "0000-0002-9730-2106",
+      "affiliations": [
+        {
+          "name": "University of Alicante",
+          "identifier": "https://ror.org/05t8bcz72",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Jorge García-Carrasco": {
+      "orcid": "0000-0003-3174-083X",
+      "affiliations": [
+        {
+          "name": "University of Alicante",
+          "identifier": "https://ror.org/05t8bcz72",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Nicolás Ruiz-Robledillo": {
+      "orcid": "0000-0002-7522-5162",
+      "affiliations": [
+        {
+          "name": "University of Alicante",
+          "identifier": "https://ror.org/05t8bcz72",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Natalia Albaladejo-Blázquez": {
+      "orcid": "0000-0002-9116-9092",
+      "affiliations": [
+        {
+          "name": "University of Alicante",
+          "identifier": "https://ror.org/05t8bcz72",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Mohand Tahar Kechadi": {
+      "orcid": "0000-0002-0176-6281",
+      "affiliations": [
+        {
+          "name": "University College Dublin",
+          "identifier": "https://ror.org/05m7pjf47",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "R. Ferrer-Cascales": {
+      "orcid": "0000-0001-6015-7454",
+      "affiliations": [
+        {
+          "name": "University of Alicante",
+          "identifier": "https://ror.org/05t8bcz72",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Juan Trujillo": {
+      "orcid": "0000-0003-0139-6724",
+      "affiliations": [
+        {
+          "name": "Lucentia Lab"
+        },
+        {
+          "name": "University of Alicante",
+          "identifier": "https://ror.org/05t8bcz72",
+          "scheme": "ROR"
+        }
+      ]
+    }
   },
   "keywords": [
     {
       "term": "EEG"
     },
     {
+      "term": "ADHD"
+    },
+    {
+      "term": "Attention Deficit Disorder with Hyperactivity",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001289"
+    },
+    {
+      "term": "children and adolescents"
+    },
+    {
+      "term": "neurophysiology"
+    },
+    {
       "term": "electroencephalography"
     },
     {
-      "term": "BIDS"
+      "term": "slackline balance task"
     },
     {
-      "term": "BrainVision"
+      "term": "cognitive assessment"
     },
     {
-      "term": "electrophysiology"
+      "term": "BALLADEER"
     }
   ],
   "related_identifiers": [
@@ -46,6 +143,21 @@
       "identifier": "10.1038/s41597-019-0104-8",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.5281/zenodo.21982977",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.28676042.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-026-06758-7",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -63,5 +175,6 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "b9a562d6bac0493214e8a0d3f2c19fec8470eec5a29dd01450311673f11d6fc8"
+  "methods_description": "Continuous EEG was recorded at 128 Hz with 14-channel (252 recordings) or 29-channel (417 recordings) montages. Five task conditions were used: CogniFit cognitive assessment, Attention Robots, and Slackline at levels 1, 6 and 11. Recordings are stored in BrainVision format with CapTrak coordinates and were organized into BIDS using MNE-BIDS.",
+  "source_hash": "c4640e2d991c4ee0d3843a72a04576c4530837834fd96d28dc1abd4a923ba5d7"
 }
