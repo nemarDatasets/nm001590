@@ -24,14 +24,11 @@
     {
       "DOI": "10.5281/zenodo.21982977",
       "Version": "1"
-    },
-    {
-      "DOI": "10.6084/m9.figshare.28676042.v2",
-      "Version": "v2"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.21982977",
+    "https://doi.org/10.6084/m9.figshare.28676042.v2",
     "https://doi.org/10.1038/s41597-026-06758-7"
   ],
   "EthicsApprovals": [
@@ -39,5 +36,5 @@
     "Alicante Institute for Health and Biomedical Research (ISABIAL) Ethical Committee approval PI2022-139.",
     "Parents and legal guardians provided written informed consent for participation, data collection, and public sharing of their children's data in anonymized form."
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }
