@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Dataset for ADHD Research in Children and Adolescents: Preprocessed Task Recordings and Seven Families of Aligned Features",
-  "description": "A BIDS derivative of EEG recordings from 669 children and adolescents collected for ADHD research. It is derived from the BALLADEER multimodal dataset and contains preprocessed continuous recordings at 128 Hz with 14 or 29 EEG channels. The upstream data come from five task conditions: a cognitive assessment, an attention robots task, and three slackline levels. The deposit also provides aligned feature families.",
-  "methods_description": "Continuous EEG was recorded at 128 Hz with either 14 or 29 channels during five task conditions: CogniFit cognitive assessment, Attention Robots, and Slackline levels 1, 6 and 11. The recordings are stored in BrainVision format with CapTrak electrode coordinates. Acquisition dates were scrubbed.",
+  "description": "A BIDS derivative of EEG recordings from 669 children and adolescents collected for ADHD research, derived from the BALLADEER multimodal dataset. The recordings were made at 128 Hz with 14 or 29 EEG channels during task conditions: a cognitive assessment, an attention robots task, and slackline balance tasks at three levels. The deposit also includes preprocessed recordings and aligned feature families.",
+  "methods_description": "Continuous EEG was recorded at 128 Hz with either 14 or 29 channels during five task conditions (CogniFit cognitive assessment, Attention Robots, and Slackline levels 1, 6 and 11). Data are stored in BrainVision format with CapTrak electrode coordinates and organized with MNE-BIDS. Exact acquisition dates were scrubbed.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -107,7 +107,7 @@
       "term": "children and adolescents"
     },
     {
-      "term": "preprocessed EEG"
+      "term": "neurophysiology"
     },
     {
       "term": "feature extraction"
@@ -165,5 +165,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "c3df97f811eb9cb6057254fa9b5067af407a5db8a181cc9d6e7551edb23b07dc"
+  "source_hash": "3c0500ccedee22a8db7016590a756805fccdb4fe5fa12dfa9c4a752ec54537b7"
 }
