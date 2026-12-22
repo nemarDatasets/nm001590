@@ -27,7 +27,7 @@ The preprocessing documented by the companion workflow, Sanchis et al., *EEG Pre
 
 ## Cohort and participant metadata
 
-The source BALLADEER cohort recruited 164 children and adolescents aged 6–18 years: 62 participants with DSM-5 clinical ADHD diagnoses (14 female, 48 male) and 102 neurotypical comparison participants (52 female, 50 male), as reported in Sanchis et al. The Zenodo `21982977` derived curation contains 156 unique participants and 669 eligible recordings. Recruitment group and assessment-derived status remain distinct in the upstream metadata; comparison participants should not automatically be interpreted as clinically confirmed healthy controls.
+The source BALLADEER cohort recruited 164 children and adolescents aged 6–18 years: 62 participants with DSM-5 clinical ADHD diagnoses and 102 neurotypical comparison participants (detailed demographic and sex distributions are reported in Sanchis et al.). The Zenodo `21982977` derived curation contains 156 unique participants and 669 eligible recordings. Recruitment group and assessment-derived status remain distinct in the upstream metadata; comparison participants should not automatically be interpreted as clinically confirmed healthy controls.
 
 This conversion stores each eligible continuous recording as a separate sequential subject directory. Accordingly, `participants.tsv` has 669 recording-level rows, and all demographic and group fields are set to `n/a`; per-recording participant linkage, task code, and ADHD/comparison status require the upstream metadata archive.
 
