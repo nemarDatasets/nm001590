@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Dataset for ADHD Research in Children and Adolescents: Preprocessed Task Recordings and Seven Families of Aligned Features",
-  "description": "A BIDS-formatted EEG derivative dataset from 669 children and adolescents, prepared for ADHD research. It contains preprocessed continuous recordings sampled at 128 Hz with 14 or 29 EEG channels. The recordings derive from the BALLADEER task inventory: cognitive assessment, Attention Robots, and slackline balance tasks at three difficulty levels. The dataset also provides seven families of aligned features.",
-  "methods_description": "Continuous EEG was recorded at 128 Hz with either 14 or 29 channels during five task conditions: CogniFit cognitive assessment, Attention Robots, and Slackline levels 1, 6 and 11. Data are stored as BrainVision files with CapTrak electrode coordinates and were organized into BIDS with MNE-BIDS. Acquisition dates were scrubbed.",
+  "description": "A BIDS derivative containing 669 continuous, preprocessed BrainVision EEG recordings (about 126 hours, 128 Hz) from children and adolescents in the BALLADEER ADHD cohort. Recordings were made with Emotiv EPOC+/EPOC X (14 channels) and CGX Quick-32r dry (29 channels) headsets during cognitive and attention tasks. Preprocessing comprised 0.5-40 Hz band-pass filtering, resampling, bad-channel interpolation and common average referencing. The feature tables and diagnosis linkage are available only in the upstream Zenodo deposit.",
+  "methods_description": "EEG was recorded from children and adolescents aged 6-18 years during cognitive assessment and attention tasks, using Emotiv EPOC+/EPOC X saline wet headsets (14 channels) and a CGX Quick-32r dry wireless headset (29 channels). Recordings were band-pass filtered at 0.5-40 Hz, resampled to 128 Hz, had bad channels interpolated, and were re-referenced to the common average. They were then converted to BIDS BrainVision format with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -107,10 +107,10 @@
       "term": "children and adolescents"
     },
     {
-      "term": "feature extraction"
+      "term": "dry electrodes"
     },
     {
-      "term": "BALLADEER"
+      "term": "preprocessed EEG"
     }
   ],
   "related_identifiers": [
@@ -163,7 +163,8 @@
     ".json",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "264af6a14002299f9cc9ca3a65f363a57a8e55179463664c80b0deca028c9487"
+  "source_hash": "5eed6a2a3a5e8bd0250d4073cb32458179544a2e97da540e6df24399e2197f56"
 }
