@@ -1,5 +1,5 @@
 1.0.6	2026-12-22
-Reconciled README cohort summary with participants.tsv demographic metadata.
+Removed per-group sex counts from the README cohort summary and pointed to Sanchis et al. for demographic distributions; participant-level demographics are not available in this deposit (participants.tsv fields are n/a).
 1.0.5	2026-12-22
 Corrected EEG sidecars with device, preprocessing, reference, and task-description metadata; expanded README documentation of dataset scope, task labels, hardware, preprocessing, cohort composition, and recording inventory.
 1.0.4	2026-12-22
