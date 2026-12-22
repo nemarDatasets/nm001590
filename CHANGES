@@ -1,6 +1,8 @@
+1.0.4	2026-12-22
+Updated release metadata and removed internal validation wording.
 1.0.3	2026-12-21
 Restored byte-exact official NEMAR CC-BY-4.0 LICENSE text.
 1.0.2	2026-12-20
-Gate v3.0 cure: corrected derivative provenance, Zenodo/BALLADEER title and authors, ethics approvals, source DOI/version links, README inventory, and official CC-BY-4.0 license.
+Corrected derivative provenance, Zenodo/BALLADEER title and authors, ethics approvals, source DOI/version links, README inventory, and official CC-BY-4.0 license.
 1.0.0	2026-12-15
 Initial NEMAR BIDS dataset deposit.
