@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Dataset for ADHD Research in Children and Adolescents: Preprocessed Task Recordings and Seven Families of Aligned Features",
-  "description": "A BIDS derivative of EEG recordings from 669 children and adolescents collected for ADHD research, derived from the BALLADEER multimodal dataset. The recordings were made at 128 Hz with 14 or 29 EEG channels during task conditions: a cognitive assessment, an attention robots task, and slackline balance tasks at three levels. The deposit also includes preprocessed recordings and aligned feature families.",
-  "methods_description": "Continuous EEG was recorded at 128 Hz with either 14 or 29 channels during five task conditions (CogniFit cognitive assessment, Attention Robots, and Slackline levels 1, 6 and 11). Data are stored in BrainVision format with CapTrak electrode coordinates and organized with MNE-BIDS. Exact acquisition dates were scrubbed.",
+  "description": "A BIDS-formatted EEG derivative dataset from 669 children and adolescents, prepared for ADHD research. It contains preprocessed continuous recordings sampled at 128 Hz with 14 or 29 EEG channels. The recordings derive from the BALLADEER task inventory: cognitive assessment, Attention Robots, and slackline balance tasks at three difficulty levels. The dataset also provides seven families of aligned features.",
+  "methods_description": "Continuous EEG was recorded at 128 Hz with either 14 or 29 channels during five task conditions: CogniFit cognitive assessment, Attention Robots, and Slackline levels 1, 6 and 11. Data are stored as BrainVision files with CapTrak electrode coordinates and were organized into BIDS with MNE-BIDS. Acquisition dates were scrubbed.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -107,10 +107,10 @@
       "term": "children and adolescents"
     },
     {
-      "term": "neurophysiology"
+      "term": "feature extraction"
     },
     {
-      "term": "feature extraction"
+      "term": "BALLADEER"
     }
   ],
   "related_identifiers": [
@@ -165,5 +165,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "3c0500ccedee22a8db7016590a756805fccdb4fe5fa12dfa9c4a752ec54537b7"
+  "source_hash": "264af6a14002299f9cc9ca3a65f363a57a8e55179463664c80b0deca028c9487"
 }
