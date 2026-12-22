@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Dataset for ADHD Research in Children and Adolescents: Preprocessed Task Recordings and Seven Families of Aligned Features",
-  "description": "A BIDS derivative containing 669 continuous, preprocessed BrainVision EEG recordings (about 126 hours, 128 Hz) from children and adolescents in the BALLADEER ADHD cohort. Recordings were made with Emotiv EPOC+/EPOC X (14 channels) and CGX Quick-32r dry (29 channels) headsets during cognitive and attention tasks. Preprocessing comprised 0.5-40 Hz band-pass filtering, resampling, bad-channel interpolation and common average referencing. The feature tables and diagnosis linkage are available only in the upstream Zenodo deposit.",
-  "methods_description": "EEG was recorded from children and adolescents aged 6-18 years during cognitive assessment and attention tasks, using Emotiv EPOC+/EPOC X saline wet headsets (14 channels) and a CGX Quick-32r dry wireless headset (29 channels). Recordings were band-pass filtered at 0.5-40 Hz, resampled to 128 Hz, had bad channels interpolated, and were re-referenced to the common average. They were then converted to BIDS BrainVision format with MNE-BIDS.",
+  "description": "A BIDS derivative of 669 continuous, preprocessed EEG recordings (about 126 hours, 128 Hz) from children and adolescents aged 6-18 years, recruited as part of an ADHD research cohort (BALLADEER). Recordings were made with Emotiv EPOC+/EPOC X (14 channels) and CGX Quick-32r (29 channels) headsets during cognitive and attention tasks. The deposit holds only the preprocessed BrainVision recordings with channel and CapTrak electrode metadata. The aligned feature tables and participant linkage are in the upstream Zenodo source deposit.",
+  "methods_description": "The source recordings used Emotiv EPOC+/EPOC X saline wet headsets (14 channels) for the CogniFit cognitive assessment and Attention Robots tasks, and a CGX Quick-32r dry wireless headset (29 channels) for the Attention Slackline tasks. Preprocessing applied a 0.5-40 Hz band-pass filter, resampling to 128 Hz, interpolation of approved bad channels, and a common average reference. It was applied continuously within recording blocks. Data were converted to BIDS with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -107,10 +107,13 @@
       "term": "children and adolescents"
     },
     {
-      "term": "dry electrodes"
+      "term": "attention tasks"
     },
     {
       "term": "preprocessed EEG"
+    },
+    {
+      "term": "dry electrodes"
     }
   ],
   "related_identifiers": [
@@ -166,5 +169,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5eed6a2a3a5e8bd0250d4073cb32458179544a2e97da540e6df24399e2197f56"
+  "source_hash": "f4439a94c21eeca9319724278e3c70290f6d2af6bba039a611cc2b68a50200ed"
 }
