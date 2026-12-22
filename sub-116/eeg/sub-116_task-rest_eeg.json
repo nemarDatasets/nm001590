@@ -1,12 +1,19 @@
 {
     "TaskName": "rest",
-    "Manufacturer": "Elekta",
+    "TaskDescription": "Uniform conversion placeholder label ('rest'). Source deposit 10.5281/zenodo.21982977 contains 669 continuous task EEG recordings from five BALLADEER tasks (BAL01 CogniFit, BAL02 Attention Robots, BAL03-BAL05 Attention Slackline levels 1, 6, 11) and includes no dedicated resting-state acquisition; per-recording task identifiers were not mapped into BIDS task entities during conversion.",
+    "Manufacturer": "Emotiv",
+    "ManufacturersModelName": "EPOC+ / EPOC X",
     "PowerLineFrequency": 50.0,
     "SamplingFrequency": 128.0,
-    "SoftwareFilters": "n/a",
+    "SoftwareFilters": {
+        "Bandpass": {
+            "LowCutoff": 0.5,
+            "HighCutoff": 40.0
+        }
+    },
     "RecordingDuration": 2695.3515625,
     "RecordingType": "continuous",
-    "EEGReference": "n/a",
+    "EEGReference": "average",
     "EEGGround": "n/a",
     "EEGPlacementScheme": "based on the extended 10/20 system",
     "EEGChannelCount": 14,
