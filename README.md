@@ -12,6 +12,20 @@ Although the full upstream resource title is preserved as the dataset `Name`, th
 
 All 669 recordings carry the BIDS entity `task-rest` and `"TaskName": "rest"` solely as a uniform conversion placeholder. During sequential conversion to `sub-001` through `sub-669`, the per-recording source task codes BAL01–BAL05 were not decoded into separate BIDS `task-*` entities. There is no dedicated resting-state acquisition in either BALLADEER v2 or Zenodo `21982977`. The source task inventory is BAL01 (CogniFit cognitive assessment), BAL02 (Attention Robots), BAL03 (Attention Slackline level 1), BAL04 (Attention Slackline level 6), and BAL05 (Attention Slackline level 11).
 
+## Source task per recording (added in 1.0.7)
+
+The `source_task` column of `participants.tsv` gives the source task code of the recording in each folder. Folder `sub-<NNN>` holds the recording with `selection_index` NNN - 1 in the source deposit's `input_recording_manifest.parquet` tables (Zenodo `10.5281/zenodo.21982977`, one table per task and feature family).
+
+| Source task | Task (source README) | Folders | Recordings |
+| --- | --- | --- | ---: |
+| BAL01 | CogniFit | `sub-001` to `sub-129` | 129 |
+| BAL02 | Attention Robots | `sub-130` to `sub-252` | 123 |
+| BAL03 | Attention Slackline Level 1 | `sub-253` to `sub-392` | 140 |
+| BAL04 | Attention Slackline Level 6 | `sub-393` to `sub-531` | 139 |
+| BAL05 | Attention Slackline Level 11 | `sub-532` to `sub-669` | 138 |
+
+For BAL02, BAL03 and BAL04, every manifest row has the same sample count and channel count as folder `selection_index` + 1, and that folder has a boundary `events.tsv` exactly when the row lists more than one continuous block. BAL01 and BAL05 are the folders before and after these 402. Their numbers (129 and 138) equal the source README's counts, and their channel counts (14 and 29) match the headsets in the table below. The `task-rest` file entity and `TaskName` are unchanged. Receipt: `code/receipts/2026-12-24_source-task.md`.
+
 ## Hardware and recording inventory
 
 The corrected device attribution and channel split are:
