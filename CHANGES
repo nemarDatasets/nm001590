@@ -1,3 +1,5 @@
+1.0.7	2026-12-24
+participants.tsv: new column source_task (BAL01-BAL05), the source task of the recording in each folder, from the source deposit's input_recording_manifest.parquet (folder number = selection_index + 1); described in participants.json and in a new README section (receipt in code/receipts). Version 1.0.6 -> 1.0.7.
 1.0.6	2026-12-22
 Removed per-group sex counts from the README cohort summary and pointed to Sanchis et al. for demographic distributions; participant-level demographics are not available in this deposit (participants.tsv fields are n/a).
 1.0.5	2026-12-22

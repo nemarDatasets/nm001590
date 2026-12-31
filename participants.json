@@ -29,5 +29,15 @@
     "height": {
         "Description": "Body height of the participant",
         "Units": "m"
+    },
+    "source_task": {
+        "Description": "Source task code of the recording in this folder (Zenodo 10.5281/zenodo.21982977); see the README section 'Source task per recording'",
+        "Levels": {
+            "BAL01": "CogniFit",
+            "BAL02": "Attention Robots",
+            "BAL03": "Attention Slackline Level 1",
+            "BAL04": "Attention Slackline Level 6",
+            "BAL05": "Attention Slackline Level 11"
+        }
     }
 }
